@@ -1,5 +1,3 @@
-# AGORA-
-SITE MENTORADIS
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
